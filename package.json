@@ -1,0 +1,25 @@
+{
+  "name": "chating",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install -- prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emnextech/LinkUp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/emnextech/LinkUp/issues"
+  },
+  "homepage": "https://github.com/emnextech/LinkUp#readme",
+  "dependencies": {
+    "backend": "^0.0.0",
+    "prefix": "^1.0.0"
+  }
+}
